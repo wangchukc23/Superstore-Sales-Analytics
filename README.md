@@ -221,17 +221,3 @@ The project uses the Sample Superstore dataset containing retail transaction rec
 - Recommendations are analytical suggestions that require further validation before implementation.
 
 ---
-
-## 10. Project Author
-
-**Cheki Wangchuk**
-
-Business Analytics | Business Intelligence | Data Analysis
-
-BSc Mathematics | MS Business Analytics
-
-This project demonstrates the application of quantitative analysis, data preparation, SQL, Python, and business intelligence to business performance questions. It highlights the use of analytical methods to transform raw business data into meaningful insights that support evidence-based management decisions.
-
----
-
-*Developed as an independent business analytics portfolio project.*
